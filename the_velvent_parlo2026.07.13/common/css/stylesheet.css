@@ -1,0 +1,261 @@
+@media screen and (min-width: 1024px) {
+  html {
+    scroll-behavior: smooth;
+  }
+  /* header */
+  header {
+    background-color: #17352b;
+    width: 100%;
+  }
+  #container {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 150px;
+    justify-content: space-between;
+    align-items: center;
+  }
+  #logo {
+    width: 152px;
+    display: flex;
+  }
+
+  #headerNav ul {
+    display: flex;
+    padding: 15px;
+    font-size: 32px;
+    color: #d7b387;
+  }
+  #headerNav ul li {
+    border-left: 1px solid #d7b387;
+    padding: 0 15px;
+    text-align: center;
+    margin: 30px 0;
+  }
+  #headerNav ul li:last-child {
+    border-right: 1px solid #d7b387;
+    padding-right: 15px;
+  }
+  #headerNav ul li a {
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+    padding-bottom: 4px;
+  }
+  #headerNav ul li a:hover {
+    border-bottom-color: #d7b387;
+  }
+  /* メインコンテンツ設定 */
+  #mainPhoto {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  /* GRAND OPENING */
+  h1 {
+    width: 1400px;
+    margin: auto;
+    text-align: center;
+    font-size: 100px;
+    color: #c90206;
+    background-color: #fff3e4;
+    line-height: 0.8;
+    width: 100%;
+  }
+  #grand {
+    display: block;
+    padding-top: 48px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  #opening {
+    display: block;
+    padding-bottom: 48px;
+    margin-bottom: 93px;
+    text-align: center;
+  }
+
+  /* 疑似要素「ー」の設定 */
+
+  h2 {
+    display: flex;
+
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #05291d;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .title_line::before {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 9px;
+    background-color: #05291d;
+    margin-right: 5px;
+  }
+  .title_line::after {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 9px;
+    background-color: #05291d;
+    margin-left: 5px;
+  }
+
+  /* PROFILE */
+  #profile {
+    display: block;
+    max-width: 100%;
+    height: 680px;
+    margin-top: 35px;
+  }
+
+  .profile_wrapper {
+    width: 1400px;
+    margin: auto;
+    display: flex;
+    height: 320px;
+    justify-content: space-between;
+    margin-top: 35px;
+    margin-bottom: 120px;
+  }
+  .profile_wrapper p {
+    display: flex;
+    font-size: 32px;
+    width: 736px;
+    height: 320px;
+    align-items: center;
+  }
+
+  /* menu */
+  #menu {
+    display: block;
+  }
+  .menu_wrapper {
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    background-color: #fff3e4;
+    height: 400px;
+
+    margin-bottom: 150px;
+  }
+  .menu_wrapper img {
+    height: 270px;
+    width: 270px;
+    margin-top: 30px;
+  }
+  .menu_wrapper p {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 30px;
+  }
+
+  /* goods */
+  #goods {
+    display: block;
+  }
+
+  .goods_wrapper {
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+
+    background-color: #fff3e4;
+    height: 400px;
+
+    margin-top: 44px;
+    margin-bottom: 150px;
+  }
+
+  .goods_wrapper img {
+    height: 270px;
+    width: 270px;
+    margin-top: 30px;
+  }
+  .goods_wrapper p {
+    font-size: 32px;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 30px;
+  }
+  /* ADDRESS */
+  #address {
+    display: block;
+  }
+  #address_wrapper {
+    display: flex;
+    justify-content: center;
+    height: 364px;
+    margin-top: 79px;
+    margin-bottom: 60px;
+  }
+
+  #address_right {
+    display: block;
+    align-items: center;
+    margin: 92px 0 160px 146px;
+  }
+  #address_wrapper p {
+    font-size: 32px;
+    color: #05291d;
+    line-height: 1.4;
+  }
+
+  #icon {
+    display: flex;
+    width: 280px;
+    height: 100px;
+    gap: 75px;
+    margin-top: 16px;
+  }
+  #address_wrapper div a {
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  #icon_x {
+    background-image: url(../../images/x-logo.webp);
+    width: 100px;
+    height: 100px;
+  }
+  #icom_instagram {
+    background-image: url(../../images/instagram-logo.webp);
+    width: 100px;
+    height: 100px;
+  }
+
+  /* footer */
+  footer {
+    background-color: #17352b;
+    height: 250px;
+  }
+  #footerNav ul {
+    display: flex;
+    justify-content: center;
+    color: #d7b387;
+    font-size: 32px;
+  }
+  #footerNav ul li {
+    border-left: 1px solid #d7b387;
+    padding: 0 15px;
+    text-align: center;
+    margin-top: 82px;
+    margin-bottom: 50px;
+  }
+  #footerNav ul li:last-child {
+    border-right: 1px solid #d7b387;
+    padding-right: 15px;
+  }
+  footer p {
+    color: #d7b387;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 60px;
+  }
+}

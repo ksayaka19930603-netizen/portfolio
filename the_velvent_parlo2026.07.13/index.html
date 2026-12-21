@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+
+    <link rel="stylesheet" href="common/css/reset.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="common/css/stylesheet.css" />
+    <!-- bxslider -->
+    <link rel="stylesheet" href="common/lib/jquery.bxslider.css" />
+
+    <title>THE VELVENT PARLO</title>
+  </head>
+  <body>
+    <header>
+      <div id="container">
+        <div id="logo">
+          <a href="/"><img src="common/images/logo.webp" alt="THE VELVENT PARLO logo" /></a>
+        </div>
+        <nav id="headerNav">
+          <ul>
+            <li><a href="/">HOME</a></li>
+            <li><a href="#menu">MENU</a></li>
+            <li><a href="/">EVENT</a></li>
+            <li><a href="#address_wrapper">ACCESS</a></li>
+            <li><a href="/">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div id="mainPhoto">
+        <img src="images/main1.webp" alt="ラテの写真" />
+        <img src="images/main2.webp" alt="コーヒーの写真" />
+        <img src="images/main3.webp" alt="店内の雰囲気" />
+        <img src="images/main4.webp" alt="キッチンの写真" />
+        <img src="images/main5.webp" alt="ハイティーの写真" />
+      </div>
+
+      <h1><span id="grand">GRAND</span> <span id="opening">OPENING</span></h1>
+
+      <section>
+        <h2 class="title_line">PROFILE</h2>
+        <div class="profile_wrapper">
+          <p>
+            生産者の情熱と持続可能な未来を支える、<br />
+            フェアトレード認証のコーヒー豆をお届けします。<br />
+            大自然の恵みをそのままに、<br />
+            一杯一杯まごころを込めて。
+          </p>
+          <img src="images/profile1.webp" alt="profile画像1。フェアトレードの豆" />
+        </div>
+        <div class="profile_wrapper">
+          <img src="images/profile2.webp" alt="profile画像2。焙煎所の様子" />
+          <p>
+            世界から届いたフェアトレードの恵みを、<br />
+            毎日お店で自家焙煎。<br />
+            もっとも香り高い瞬間のコーヒーをお届けします。
+          </p>
+        </div>
+      </section>
+
+      <section id="menu">
+        <h2 class="title_line">MENU</h2>
+        <ul class="menu_wrapper">
+          <li>
+            <img src="common/images/menu-coffee.webp" alt="coffee" />
+            <p>coffee</p>
+          </li>
+          <li>
+            <img src="common/images/menu-tee.webp" alt="tea" />
+            <p>tea</p>
+          </li>
+          <li>
+            <img src="common/images/menu-other-drink.webp" alt="other-drink" />
+            <p>other drink</p>
+          </li>
+          <li>
+            <img src="common/images/menu-high-tea.webp" alt="high-tea" />
+            <p>high tea</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="goods">
+        <h2 class="title_line">GOODS</h2>
+        <ul class="goods_wrapper">
+          <li>
+            <img src="common/images/goods-tool.webp" alt="tool" />
+            <p>tool</p>
+          </li>
+          <li>
+            <img src="common/images/goos-coffeebeans.webp" alt="coffee beans" />
+            <p>coffee beans</p>
+          </li>
+          <li>
+            <img src="common/images/goos-leaves.webp" alt="tea leaves" />
+            <p>tea leaves</p>
+          </li>
+          <li>
+            <img src="common/images/goos-cup.webp" alt="cup" />
+            <p>cup</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="address">
+        <h2 class="title_line">ADDRESS</h2>
+        <div id="address_wrapper">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1640.0739042684102!2d135.49884530827725!3d34.70145167272944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sja!2sjp!4v1783402169288!5m2!1sja!2sjp" width="364" height="364" style="border: 0" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <div id="address_right">
+            <p>
+              大阪府大阪市来北区曽根崎町<br />
+              TEL：06-6627-XXXX
+            </p>
+            <div id="icon"><a href="/" id="icon_x"></a><a href="/" id="icom_instagram"></a></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <nav id="footerNav">
+        <ul>
+          <li><a href="/">HOME</a></li>
+          <li><a href="/">CONTACT</a></li>
+          <li><a href="/">採用情報</a></li>
+          <li><a href="/">CSR活動</a></li>
+        </ul>
+      </nav>
+      <p>&copy;THE VELVENT PARLO</p>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="common/lib/jquery.bxslider.js"></script>
+    <script>
+      $(function () {
+        $("#mainPhoto").bxSlider({
+          auto: true,
+          pause: 4000,
+          speed: 1000,
+        });
+      });
+    </script>
+  </body>
+</html>
