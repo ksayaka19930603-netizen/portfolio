@@ -1,0 +1,677 @@
+html {
+  scroll-behavior: smooth;
+}
+@media screen and (min-width: 768px) {
+  body {
+    font-family: "Shippori Mincho", serif;
+    background-color: #f9f6f2;
+    color: #111e38;
+  }
+  dl {
+    font-family: "Shippori Mincho", serif;
+  }
+  nav li,
+  h2,
+  h3,
+  dt,
+  .copyright {
+    font-family: "Playfair Display", serif;
+  }
+  h1 {
+    font-family: "Playfair Display", "Shippori Mincho";
+  }
+  h2 {
+    font-size: 24px;
+  }
+
+  header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+  }
+  .header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    max-width: 1424px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  #logo {
+    width: 128px;
+    height: auto;
+  }
+  #headerNav {
+    flex-shrink: 0;
+    margin-right: 20%;
+  }
+  #headerNav ul {
+    display: flex;
+    gap: 40px;
+  }
+  #headerNav li {
+    font-size: 20px;
+  }
+
+  #headerNav a {
+    display: inline-block;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+  }
+  #headerNav a:hover {
+    border-bottom-color: #111e38;
+  }
+
+  #hero {
+    --hero-img: url(../../images/hero.webp);
+    --hero-veil: 0;
+    background:
+     /* 画像差し替えの色調整*/
+      linear-gradient(rgba(249, 246, 242, var(--hero-veil)), rgba(249, 246, 242, var(--hero-veil))),
+      linear-gradient(to bottom, rgba(249, 246, 242, 1) 0%, rgba(249, 246, 242, 0.1) 30%, rgba(249, 246, 242, 0) 50%, rgba(249, 246, 242, 0.1) 64%, #f9f6f2 100%),
+      var(--hero-img) center / cover no-repeat;
+    height: 750px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  #hero h1 {
+    font-size: 64px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    padding-left: 1.5em;
+    line-height: 1.55;
+  }
+  /* コンセプト */
+  .concept {
+    display: flex;
+  }
+  .inner {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1320px;
+    margin: 0 auto;
+  }
+  .concept-img {
+    width: 100%;
+    max-width: 610px;
+  }
+  .concept-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: -20px 20px 32px 0 rgba(0, 0, 0, 0.25);
+  }
+  .concept-text {
+    margin-left: 38px;
+    font-size: 24px;
+  }
+  .concept-text h2 {
+    margin-top: 70px;
+    margin-left: 274px;
+  }
+  .concept-text p {
+    margin-top: 80px;
+    line-height: 1.65;
+  }
+  br.sp {
+    display: none;
+  }
+
+  /* メニュー */
+  #menu {
+    display: flex;
+    justify-content: center;
+    gap: 122px;
+  }
+
+  .HandMenu-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 594px;
+    margin-top: 132px;
+  }
+
+  .HandMenu-img h2 {
+    margin-bottom: 33px;
+    text-align: center;
+  }
+  .HandMenu-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: 10px 10px 32px 0 rgba(0, 0, 0, 0.25);
+  }
+  .HandMenu-img:active {
+    /* 動き */
+    transform: translateY(3px);
+  }
+
+  .FootMenu-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 594px;
+    margin-top: 132px;
+  }
+  .FootMenu-img:active {
+    /* 動き */
+    transform: translateY(3px);
+  }
+
+  .FootMenu-img h2 {
+    margin-bottom: 33px;
+    text-align: center;
+  }
+  .FootMenu-img img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: 10px 10px 32px 0 rgba(0, 0, 0, 0.25);
+  }
+
+  /* 予約ボタン */
+  .btn .sp {
+    display: none;
+  }
+
+  .inner_btn {
+    /* ボタン位置 */
+    display: flex;
+    width: 100%;
+    max-width: 1318px;
+    height: 250px;
+    margin-left: 146px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .btn {
+    /* ボタン作成 */
+    position: relative;
+    display: block;
+    width: 308px;
+    height: 80px;
+    font-weight: bold;
+    font-size: 24px;
+    background-color: #b8913f;
+    border-radius: 100vh;
+    text-decoration: none;
+    overflow: hidden;
+  }
+
+  .btn span {
+    /* ボタン文字 */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    z-index: 1;
+    transition: ease all 0.3s;
+  }
+
+  /* 中心から広がる箱 */
+  .btn::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    width: 0;
+    height: 0;
+    background-color: #fff;
+    border-radius: 100vh;
+    z-index: 0;
+    transition: ease-out all 0.2s;
+  }
+
+  /* PCのホバー */
+
+  .btn:hover::before {
+    /* hoverしたら白 */
+    width: 304px; /* 幅308 - 4 */
+    height: 76px; /* 高さ80 - 4 */
+  }
+  .btn:hover span {
+    /* hoverしたときの文字色 */
+    color: #b8913f;
+  }
+
+  /* 予約背景 */
+  #reserve {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 80%;
+    max-width: 1318px;
+    height: 250px;
+    margin: 124px auto 141px;
+  }
+
+  /* 影を付ける外側 */
+  .reserve-wrap {
+    position: absolute;
+    inset: 0;
+    filter: drop-shadow(4px 10px 16px rgba(0, 0, 0, 0.35));
+  }
+
+  .reserve-bg {
+    /* 写真＋左を透かし */
+    width: 100%;
+    height: 100%;
+    background: url(../../images/reservation.webp) right center / auto 100% no-repeat;
+    mask-image: linear-gradient(to right, transparent 12%, #000 77%);
+  }
+
+  /* Gallery */
+  .GallerySlide {
+    max-width: 1320px;
+    margin: 0 auto;
+  }
+
+  .GallerySlide h2 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .slider li {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+  .slider li img {
+    display: block;
+    width: 300px;
+    transform: scale(0.5); /* 端：小 */
+    transition: transform 0.6s ease;
+  }
+  .slider li.near img {
+    transform: scale(0.83); /* 両隣　*/
+  }
+  .slider .slick-center img {
+    transform: scale(1); /* 中央 */
+  }
+
+  /* お店情報 */
+  #access-all {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1320px;
+    height: auto;
+    margin-top: 150px;
+    background-color: #f1e3d3;
+  }
+
+  #access {
+    display: block;
+  }
+  .access-top {
+    display: flex;
+  }
+
+  .access-img li {
+    width: 300px;
+    height: 300px;
+    margin: 100px 90px 50px 100px;
+  }
+
+  #access-info {
+    display: flex;
+    width: 724px;
+    align-items: center;
+    flex-direction: column;
+  }
+  #access-info h2 {
+    margin-top: 100px;
+    text-align: center;
+  }
+
+  .access-list {
+    display: grid;
+    margin-top: 70px;
+    font-size: 24px;
+    grid-template-columns: 8em 1fr; /* 左：項目名の幅、右：残り全部 */
+    gap: 24px 40px;
+    line-height: 1.8;
+  }
+
+  /* スタッフプロフィール */
+  .staff-profile dl,
+  .staff-profile dt,
+  .staff-profile dd {
+    margin: 0;
+  }
+  #staff {
+    display: flex;
+    align-items: center;
+  }
+  .staff-img {
+    width: 300px;
+    height: 300px;
+    margin: 50px 90px 100px 100px;
+  }
+  .staff-profile {
+    width: 535px;
+    margin-left: 50px;
+  }
+  .staff-profile h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 14px;
+    margin-bottom: 35px;
+  }
+
+  .staff-profile dl,
+  .staff-profile p {
+    text-align: center;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  .staff-profile p {
+    margin-bottom: 14px;
+  }
+  .staff-profile dd {
+    margin-bottom: 25px;
+  }
+  .staff-profile dd:last-child {
+    margin-bottom: 0;
+  }
+  .staff-profile-pTop {
+    margin: 40px 0;
+  }
+
+  /* footer */
+
+  footer {
+    width: 100%;
+  }
+  #footerNav {
+    flex: none;
+  }
+  .pc-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    max-width: 1424px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  #footerNav ul {
+    display: flex;
+    margin: 74px 0 0;
+    width: 100%; /* 中身の幅 */
+    gap: 0 40px;
+    padding-left: 130px;
+  }
+  #footerNav a {
+    display: inline-block;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+  }
+  #footerNav a:hover {
+    border-bottom-color: #111e38;
+  }
+
+  .pc-footer p {
+    width: 100%;
+    margin-bottom: 55px;
+  }
+  .copyright {
+    padding-left: 246px;
+  }
+
+  .sp-footer {
+    padding-right: 150px;
+  }
+  .pc-footer dl {
+    display: grid;
+    grid-template-columns: 5em 1fr; /* 左：項目名の幅、右：内容 */
+    gap: 8px 18px; /* 行間・列間 */
+
+    margin: 63px 0 0;
+    font-size: 20px;
+  }
+
+  /* Menuページ */
+
+  /* .sp { */
+  /* display: none; */
+  /* } */
+
+  #hero.hero-menu {
+    --hero-img: url(../../menu/images/hero.webp); /* 画像差し替え*/
+    --hero-veil: 0.4; /* 画像差し替えの色調整*/
+  }
+
+  .menu-inner {
+    display: flex;
+    max-width: 1350px;
+    justify-content: space-between;
+    margin: 0 auto;
+  }
+  .menu h2 {
+    display: block;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 32px;
+    font-weight: bold;
+  }
+  .menu span {
+    display: block;
+    font-size: 14px;
+    margin-top: 8px;
+    margin-bottom: 40px;
+  }
+  .menu-photo {
+    position: relative;
+    width: 864px;
+    height: 480px;
+    flex-shrink: 0;
+  }
+
+  .menu-photo img {
+    position: absolute;
+    object-fit: cover; /* 比率を保ったまま枠を埋める */
+  }
+  .menu-photo-back {
+    top: 0;
+    left: 0;
+    width: 530px;
+    height: 336px;
+  }
+  .menu-photo-front {
+    top: 137px; /* 下にずらす */
+    left: 325px; /* 右にずらす */
+    width: 530px;
+    height: 336px;
+    z-index: 1; /* 手前に出す */
+  }
+
+  .menu-dt-dd {
+    width: 386px;
+  }
+
+  .menu-dt-dd h3 {
+    display: block;
+    justify-content: center;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 500;
+    margin-top: 60px;
+  }
+
+  .menu-dt-dd h3 span {
+    display: block;
+    font-size: 16px;
+    margin: 8px auto 48px;
+  }
+
+  .menu-dt-dd dl {
+    display: grid;
+    grid-template-columns: 1fr auto; /* 左:項目名、右:値段 */
+    font-size: 20px;
+  }
+  .menu-dt-dd dt {
+    margin-bottom: 38px;
+  }
+
+  .menu-inner-reverse {
+    display: flex;
+    max-width: 1350px;
+    justify-content: space-between;
+    margin: 0 auto;
+  }
+
+  .menu-inner-reverse .menu-photo-back {
+    top: 0;
+    left: 337px;
+    width: 530px;
+    height: 336px;
+  }
+  .menu-inner-reverse .menu-photo-front {
+    top: 134px; /* 下にずらす */
+    left: 83px; /* 右にずらす */
+    width: 530px;
+    height: 336px;
+    z-index: 1; /* 手前に出す */
+  }
+
+  /* ボタン位置 */
+  .menu-inner-btn {
+    display: flex;
+    justify-content: center;
+    margin: 46px auto 96px;
+  }
+  /* footmenu */
+  .foot-menu .menu-inner {
+    justify-content: center;
+    gap: 273px;
+  }
+  .foot-menu-photo .sp {
+    display: none;
+  }
+  .foot-menu-photo {
+    width: 427px;
+    height: 339px;
+  }
+  .footmanu_photo-up {
+    margin: 36px auto 50px;
+  }
+
+  /* Contactページ */
+  #hero.hero-contact h1 {
+    padding-left: 0;
+  }
+
+  #hero.hero-contact {
+    --hero-img: url(../images/concept-contact.webp); /* 画像差し替え*/
+    --hero-veil: 0.4; /* 画像差し替えの色調整*/
+  }
+
+  .contact {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 578px;
+  }
+
+  .contact h2 {
+    display: flex;
+    font-weight: bold;
+    font-size: 32px;
+    justify-content: center;
+    margin: 53px auto 40px;
+  }
+  .contact p {
+    color: red;
+    font-size: 20px;
+    margin-bottom: 185px;
+  }
+
+  .form-item label {
+    display: block;
+    text-align: center;
+    margin-bottom: 34px;
+    font-size: 32px;
+  }
+  .form-item input {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 200px;
+    width: 536px;
+  }
+  .form-item legend {
+    display: block;
+    text-align: center;
+    margin: 0 auto;
+    margin-bottom: 75px;
+    font-size: 32px;
+  }
+  input:required:invalid:not(:placeholder-shown) {
+    /* 未入力時の設定 */
+    border: 1px solid red;
+  }
+  .form-item textarea {
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 128px;
+    width: 600px;
+    height: 218px;
+  }
+  .form-item p {
+    color: red;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 62px;
+  }
+
+  .contact_btn {
+    position: relative;
+    display: block;
+    align-items: center;
+    width: 230px;
+    height: 56px;
+    background-color: #b8913f;
+    text-decoration: none;
+    overflow: hidden;
+    margin: 0 auto 368px;
+  }
+  .contact-btn {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 36px;
+    color: #fff;
+    z-index: 1;
+    transition: ease all 0.3s;
+  }
+}

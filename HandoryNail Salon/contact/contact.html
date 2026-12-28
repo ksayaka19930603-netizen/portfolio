@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Handory Nail Salon</title>
+    <link rel="stylesheet" href="../common/css/reset.css" />
+    <link rel="stylesheet" href="../common/css/pc-stylesheet.css" />
+    <link rel="stylesheet" href="../common/css/sp-stylesheet.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Shippori+Mincho&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Shippori+Mincho&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../common/css/slick.css" />
+    <link rel="stylesheet" type="text/css" href="../common/css/slick-theme.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <div id="logo">
+          <a href="/"><img src="../common/images/HandoryLogo.webp" alt="Handory Nail Salon" /></a>
+        </div>
+        <div id="nav-toggle">
+          <div>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+        <div nav id="headerNav">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#concept">Concept</a></li>
+            <li><a href="../menu/menu.html">Menu</a></li>
+            <li><a href="../index.html#reserve">Reserve</a></li>
+            <li><a href="../contact/contact.html">Contact</a></li>
+            <li><a href="../index.html#gallery">Gallery</a></li>
+            <li><a href="../index.html#access">Access</a></li>
+            <li><a href="../index.html#staff">Staff</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <section id="hero" class="hero-contact">
+      <h1>Contact</h1>
+    </section>
+    <main>
+      <section class="contact">
+        <div>
+          <h2>お問い合わせフォーム</h2>
+          <p>※こちらのページからの予約・変更・キャンセルは<br class="sp" />受け付けておりません<br />※予約のお客様は予約フォームから<br class="sp" />お願いいたします。<br />※変更・キャンセルをご希望される方は、<br class="sp" />お電話にてお知らせください</p>
+        </div>
+      </section>
+      <form action="#" method="post" class="form" novalidate>
+        <div class="form-item">
+          <label for="”name”">お名前</label>
+          <input type="”text”" id="name" name="name" placeholder="入力してください" required />
+        </div>
+        <div class="form-item">
+          <label for="”name”">フリガナ</label>
+          <input type="”text”" id="name" name="name" placeholder="入力してください" required />
+        </div>
+        <fieldset class="form-item">
+          <legend>ご連絡先</legend>
+          <div class="form-sub">
+            <label for="email">メールアドレス</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+          </div>
+
+          <div class="form-sub">
+            <label for="tel">電話番号</label>
+            <input type="tel" id="tel" name="tel" placeholder="0123456789" required />
+          </div>
+        </fieldset>
+
+        <div class="form-item">
+          <label for="message">お問い合わせ内容</label>
+          <textarea id="message" name="message" rows="6" placeholder="ご自由にご記入ください" required></textarea>
+          <p class="form-note">※内容をご確認の上、送信してください※</p>
+        </div>
+
+        <div class="contact_btn">
+          <a href="" class="contact-btn">送信</a>
+        </div>
+      </form>
+    </main>
+    <footer>
+      <div class="pc-footer">
+        <nav id="footerNav">
+          <ul>
+            <li><a href="/">Top</a></li>
+            <li><a href="../index.html#access">Access</a></li>
+            <li><a href="../index.html#menu">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="../index.html#reserve">ご予約</a></li>
+          </ul>
+        </nav>
+
+        <div class="sp-footer">
+          <dl>
+            <dt>TEL</dt>
+            <dd>075-×××-××××</dd>
+            <dt>営業時間</dt>
+            <dd>10：00～20：00</dd>
+            <dt>定休日</dt>
+            <dd>祝日・毎週火曜日・水曜日</dd>
+          </dl>
+        </div>
+        <p class="copyright">&copy;Handory LTD</p>
+      </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="../common/js/slick.min.js"></script>
+
+    <script type="text/javascript">
+      $(function () {
+        <!-- ハンバーガーメニュー -->
+        $("#nav-toggle").on("click", function () {
+          $("body").toggleClass("open");
+        });
+      });
+    </script>
+  </body>
+</html>
